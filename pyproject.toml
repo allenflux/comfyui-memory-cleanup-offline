@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-memory-cleanup-offline"
+description = "Offline-ready, memory-guarded repackaging of Comfyui-Memory_Cleanup with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.1.4"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-memory-cleanup-offline"
+Upstream = "https://github.com/LAOGOU-666/Comfyui-Memory_Cleanup"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "Comfyui-Memory_Cleanup (Offline)"
+Icon = ""
